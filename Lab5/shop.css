@@ -1,0 +1,151 @@
+
+/* Errors found in the original CSS:
+1. Line 2: 'Robotto' is incorrect. It should be 'Roboto'.
+2. Line 4: 'no repeat' is incorrect. It should be 'no-repeat'.
+3. Line 5: 'bacground-position' is incorrect. It should be 'background-position'.
+4. Line 18: display: inline is incorrect. It should be display: block.
+5. Line 23: li:a:hover is incorrect. It should be nav li a:hover.
+6. Line 27: border-collapse: collapsed is incorrect. It should be border-collapse: collapse.
+7. Line 34: nth-child(2) should be nth-child(even).
+8. Line 37: tr:hovered is incorrect. It should be tr:hover.
+9. Line 45: Missing semicolon (;).
+*/
+
+/* General page styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+/* Part 2: Header */
+header {
+    background-image: url("books.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-family: 'Merriweather', serif;
+    color: white;
+}
+
+header p {
+    color: white;
+}
+
+/* Navigation bar */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #111;
+}
+
+/* Part 2: Active navigation */
+nav li a.active {
+    background-color: #04AA6D;
+}
+
+/* Part 2: Main content */
+main {
+    width: 90%;
+    max-width: 980px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+}
+
+/* Heading */
+h2 {
+    font-family: 'Merriweather', serif;
+    color: #1B4F72;
+}
+
+/* Part 2: Paragraph */
+p {
+    line-height: 1.6;
+}
+
+/* Product table */
+#products {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Table cells */
+#products td,
+#products th {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+/* Part 2: Table header */
+#products th {
+    background-color: #04AA6D;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* Alternating row colours */
+#products tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Table hover */
+#products tr:hover {
+    background-color: #ddd;
+}
+
+/* Part 2: Price alignment */
+#products td.price {
+    text-align: right;
+}
+
+/* Part 2: Footer */
+footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+    main {
+        width: 90%;
+        padding: 10px;
+    }
+
+    nav li {
+        float: none;
+    }
+
+    #products {
+        font-size: 12px;
+    }
+}
