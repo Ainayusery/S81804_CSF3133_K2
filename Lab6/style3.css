@@ -1,0 +1,119 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #205375;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sections */
+.player-section,
+.game-section,
+.result-section,
+.history-section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 8px;
+}
+
+/* Input */
+input {
+    padding: 8px;
+    margin: 10px;
+}
+
+/* Buttons */
+button {
+    background-color: #3282B8;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #205375;
+}
+
+/* Player and computer images */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.choices img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* Result */
+.result-section {
+    text-align: center;
+}
+
+/* Scoreboard */
+#result {
+    font-weight: bold;
+}
+
+/* History table */
+#history {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#history th,
+#history td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+#history th {
+    background-color: #205375;
+    color: white;
+}
+
+/* Table rows */
+#history tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #ddd;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* Mobile screen */
+@media screen and (max-width: 600px) {
+    .choices {
+        gap: 20px;
+    }
+
+    .choices img {
+        width: 90px;
+        height: 90px;
+    }
+}
