@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Grade Calculator</title>
+
+    <!-- Error 1 (Original Line 6):
+         Missing link to external CSS file.
+         Fixed: Added link to style.css. -->
+
+    <link rel="stylesheet" href="grade.css">
+</head>
+
+<body>
+
+    <h2>Student Grade Calculator</h2>
+
+    <!-- Student Grade Form -->
+
+    <!-- Error 2 (Original Line 9):
+         Missing return before checkMark().
+         Fixed: onsubmit="return checkMark()"
+         This prevents the page from refreshing. -->
+
+    <form name="gradeForm" onsubmit="return checkMark()">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="mark">Mark (0-100):</label>
+        <input type="text" id="mark" name="mark"><br><br>
+
+        <button type="submit">Check Grade</button>
+
+        <!-- Additional feature: Random Mark button -->
+        <button type="button" onclick="randomMark()">
+            Random Mark
+        </button>
+
+    </form>
+
+    <!-- Display result -->
+    <p id="result"></p>
+
+    <!-- Display checking date and time -->
+    <p id="checkTime"></p>
+
+    <!-- Error 3 (Original Line 17):
+         Function name showtable() has incorrect capitalization.
+         Fixed: Changed showtable() to showTable(). -->
+
+    <button type="button" onclick="showTable()">
+        Show Grade Table
+    </button>
+
+    <!-- Display grade table -->
+    <div id="tableContainer"></div>
+
+    <!-- Error 4 (Original Line 19):
+         Incorrect JavaScript file name: grades.js.
+         Fixed: Changed to grade.js. -->
+
+    <script src="grade.js"></script>
+
+</body>
+</html>
