@@ -1,0 +1,295 @@
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7fc;
+    color: #333;
+}
+
+/* Side Navigation */
+.sidebar {
+    width: 180px;
+    height: 100%;
+    background-color: #36648b;
+    position: fixed;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+.sidebar a:hover {
+    background-color: #6096ba;
+}
+
+/* Main Content */
+main {
+    margin-left: 180px;
+}
+
+/* 1. Transparent Image Text */
+.hero {
+    height: 350px;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+        url("image5.jpeg");
+
+    background-size: contain;
+    background-color: #333;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* General Section */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    color: #36648b;
+}
+
+/* 2. Form on Image */
+.login-section {
+    background-color: #f2f7fc;
+    padding: 40px
+    background-size: cover;
+    background-position: center;
+}
+
+.login-section h2 {
+    color: #36648b;
+}
+
+.login-box {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 25px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #36648b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #244663;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* 4. Automatic Slideshow */
+#gallery {
+    background-color: white;
+}
+
+.slideshow {
+    max-width: 700px;
+    height: 300px;
+    margin: auto;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 5. Profile Card */
+.profile-card {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+}
+
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.profile-card h3 {
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.social a {
+    display: inline-block;
+    background-color: #36648b;
+    color: white;
+    padding: 8px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.social a:hover {
+    background-color: #244663;
+}
+
+/* 6. Progress Bar */
+#skills {
+    background-color: white;
+}
+
+.skill {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.skill p {
+    margin-bottom: 8px;
+}
+
+.progress {
+    width: 100%;
+    height: 20px;
+    background-color: #ddd;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #6096ba;
+}
+
+.html {
+    width: 80%;
+}
+
+.css {
+    width: 70%;
+}
+
+.javascript {
+    width: 50%;
+}
+
+/* 7. Collapsible Section */
+.faq {
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+.faq-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #36648b;
+    color: white;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.faq-button:hover {
+    background-color: #244663;
+}
+
+.faq-answer {
+    display: none;
+    background-color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.faq-answer.show {
+    display: block;
+}
+
+/* Footer */
+footer {
+    background-color: #36648b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar h2 {
+        text-align: center;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .hero {
+        height: 250px;
+    }
+
+    .hero-text h1 {
+        font-size: 24px;
+    }
+
+    .slideshow {
+        height: 200px;
+    }
+}

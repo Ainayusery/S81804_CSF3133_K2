@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Homepage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>My Homepage</h2>
+        <a href="#home">Home</a>
+        <a href="#login">Login</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main>
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h1>Welcome to My Homepage</h1>
+                <p>This is my personal website.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="login" class="login-section">
+            <h2>Login Form</h2>
+
+            <div class="login-box">
+                <form id="loginForm">
+                    <label>Username:</label>
+                    <input type="text" id="username" required>
+
+                    <label>Password:</label>
+                    <input type="password" id="password" required>
+
+                    <button type="submit">Login</button>
+                </form>
+
+                <p id="message"></p>
+            </div>
+        </section>
+
+        <!-- 3. Side Navigation -->
+        <!-- Navigation is available on the left side -->
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery">
+            <h2>My Gallery</h2>
+
+            <div class="slideshow">
+                <img id="slideImage"
+                     src="image1.jpeg"
+                     alt="Gallery image">
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="profile">
+            <h2>My Profile</h2>
+
+            <div class="profile-card">
+                <img src="image1.jpeg"
+                     alt="Profile picture">
+
+                <h3>My Name</h3>
+                <p>Computer Science Student</p>
+
+                <p>
+                    Hello! I am a student who enjoys
+                    learning new things and technology.
+                </p>
+
+                <div class="social">
+                    <a href="https://www.instagram.com/">Instagram</a>
+                    <a href="https://www.facebook.com/">Facebook</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <div class="skill">
+                <p>HTML - 80%</p>
+                <div class="progress">
+                    <div class="progress-fill html"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>CSS - 70%</p>
+                <div class="progress">
+                    <div class="progress-fill css"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>JavaScript - 50%</p>
+                <div class="progress">
+                    <div class="progress-fill javascript"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <button class="faq-button">
+                    What is my website about?
+                </button>
+                <div class="faq-answer">
+                    <p>This is my personal homepage.</p>
+                </div>
+            </div>
+
+            <div class="faq">
+                <button class="faq-button">
+                    What is my hobby?
+                </button>
+                <div class="faq-answer">
+                    <p>My hobby is watching movies and listening to music.</p>
+                </div>
+            </div>
+
+            <div class="faq">
+                <button class="faq-button">
+                    What is my goal?
+                </button>
+                <div class="faq-answer">
+                    <p>My goal is to improve my knowledge and skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 My Personal Homepage.All rights reserved</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
