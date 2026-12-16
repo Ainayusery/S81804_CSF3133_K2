@@ -1,0 +1,160 @@
+/* General Style */
+body {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #f8faff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #102a43;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.navbar-brand:hover {
+    color: #38bdf8;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #38bdf8;
+}
+
+/* Home */
+.hero {
+    background: linear-gradient(120deg, #102a43, #176b87);
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.btn-custom {
+    background-color: #38bdf8;
+    color: #102a43;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: white;
+    color: #102a43;
+}
+
+/* Section */
+section {
+    padding: 75px 20px;
+    scroll-margin-top: 65px;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    color: #102a43;
+    margin-bottom: 40px;
+}
+
+/* About */
+.about-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.about-box h4 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+/* Services */
+.service-card {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.service-card h5 {
+    color: #176b87;
+    font-weight: bold;
+}
+
+/* Contact */
+#contact {
+    background-color: #eaf4fa;
+}
+
+.contact-box {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.form-control {
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 85px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+}
